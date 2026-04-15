@@ -1,0 +1,5 @@
+{
+  "name": "FeedbackPulse",
+  "description": "A student feedback collection and sentiment analysis platform with real-time dashboard reporting.",
+  "requestFramePermissions": []
+}
